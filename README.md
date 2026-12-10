@@ -12,11 +12,11 @@ import sysl.time.DurationUnits
 @export("main")
 run() -> int =
     if !init()
-        print("the wireless chip did not start")
+        println("the wireless chip did not start")
         return 1
 
     wait_for_terminal()
-    print("hello from sysl, on an RP2040")
+    println("hello from sysl, on an RP2040")
 
     loop
         led(true)
@@ -30,7 +30,7 @@ That is a whole program. There is no C in it, and no C in the project that build
 
 ```hocon
 dependencies {
-  pico { git = "github.com/sysl-lang/pico", version = "0.1.3" }
+  pico { git = "github.com/sysl-lang/pico", version = "0.1.4" }
 }
 ```
 
